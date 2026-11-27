@@ -38,7 +38,8 @@
 \usepackage{fancyhdr}
 \usepackage{lastpage}
 \usepackage{enumitem}
-\setlist{nolistsep,leftmargin=0.15in, rightmargin=0.15in}
+\setlist[itemize]{leftmargin=1.1em, labelsep=0.45em, rightmargin=0pt,
+                  topsep=2pt, partopsep=0pt, itemsep=0pt, parsep=0pt}
 \usepackage[log-declarations=false]{xparse}
 \usepackage[no-math]{fontspec}
 \usepackage{microtype}
@@ -69,7 +70,7 @@
 \definecolor{meta}{gray}{0.4}
 \newcommand{\entryhead}[3][]{{\large #2}\if\relax\detokenize{#1}\relax\else\ \textit{(#1)}\fi\rdate{\textcolor{meta}{#3}}}
 \renewcommand{\date}[1]{#1}
-\renewcommand{\labelitemi}{-}
+\renewcommand{\labelitemi}{\textendash}
 
 \setmainfont[Scale=0.8,Ligatures={TeX,Common}]{Optima}
 \setmonofont[Scale=0.8,Ligatures={TeX,Common}]{Optima}
@@ -110,7 +111,7 @@
 \smallskip
 \mhead{Overview}
 \par\vspace{-\baselineskip}
-\mhead{}Director of Imaging at \href{https://insitro.com}{insitro}, leading the Software for Imaging and Imaging ML teams that build systems which create PB-scale cellular datasets. Computational imaging Ph.D. from UC Berkeley; previously a photonics engineer in Apple's Exploratory Design Group.
+\mhead{}Director of Imaging at \href{https://insitro.com}{insitro}, leading the Software for Imaging, Imaging ML, and Microscopy teams that build systems which create PB-scale cellular datasets. Computational imaging Ph.D. from UC Berkeley; previously a photonics engineer in Apple's Exploratory Design Group.
 
 \medskip
 \mhead{Professional \newline Experience}%
@@ -123,15 +124,15 @@
 \emph{Staff Automation Engineer, Microscopy}  \rdate{{March~2023 -- August~2023}} \newline
 \emph{Senior Machine Learning Optical Engineer}  \rdate{{November~2021 -- February~2023}}
 \begin{itemize*}
-  \item Lead 16+ engineers across Software for Imaging, Imaging Machine Learning, and Microscopy
-  \item Manager and hands-on architect of insitro's high-throughput imaging platform, which produces billions of images per year using \href{https://doi.org/10.1038/s41467-025-66778-6}{pooled CRISPR screening with self-supervised phenotyping}
+  \item Lead 16+ engineers across Software for Imaging, Imaging ML, and Microscopy, as manager and hands-on technical architect
+  \item Architected insitro's high-throughput imaging platform, which produces billions of images per year for \href{https://doi.org/10.1038/s41467-025-66778-6}{pooled CRISPR screening with self-supervised phenotyping}
 \end{itemize*}
 
 \smallskip
 \entryhead[hybrid]{\textbf{Apple}, Exploratory Design Group (XDG)}{Cupertino, CA}\newline
 \emph{Photonics Engineer}  \rdate{{July~2019 -- October~2021}}
 \begin{itemize*}
-  \item Tech lead for an exploratory biophotonics prototype, covering optomechanical simulation and tolerance analysis (FRED, NX), FMEA, human-factors assessment, and a human-subjects study
+  \item Led technical development of an exploratory biophotonics prototype: optomechanical simulation and tolerance analysis (FRED, NX), FMEA, human-factors assessment, and a human-subjects study
   \item Analyzed study data and regularly presented results to leadership, including an Apple Fellow
   \item Designed optomechanical components and managed fabrication, including tolerance control
 \end{itemize*}
@@ -140,7 +141,7 @@
 \entryhead[on-site]{\textbf{Duke University}, DISP Lab}{Durham, NC}\newline
 \emph{Associate in Research (\href{http://www.disp.duke.edu/}{PI: David Brady}) } \rdate{May~2013 -- May~2014}
 \begin{itemize*}
-	\item Optomechanical design engineer for the AWARE Gigapixel camera; Work featured on \href{http://www.npr.org/2013/12/10/250000359/supercamera-more-pixels-than-you-know-what-to-do-with}{NPR}
+	\item Designed optomechanics for the AWARE gigapixel camera, featured on \href{http://www.npr.org/2013/12/10/250000359/supercamera-more-pixels-than-you-know-what-to-do-with}{NPR}
 \end{itemize*}
 
 \medskip
@@ -148,8 +149,8 @@
 \entryhead{\textbf{University of California, Berkeley}}{Berkeley, CA}\newline
 \emph{Ph.D. and M.S., \href{http://ast.coe.berkeley.edu/}{Applied Science and Technology}}. \rdate{June~2014 -- May~2019}
 \begin{itemize*}
-  \item Research in light microscopy; I built expertise spanning signal processing, image analysis, optics, and inverse problems. Dissertation: \href{https://escholarship.org/uc/item/70d9j190}{Quantitative Microscopy Using Coded Illumination}
-  \item Co-founded \href{http://sci-microscopy.com/}{Spectral Coded Illumination, Inc.}, a startup commercializing programmable LED illumination for microscopy. Sold 70+ units to academic and industrial labs in 14 countries
+  \item Dissertation: \href{https://escholarship.org/uc/item/70d9j190}{Quantitative Microscopy Using Coded Illumination}; research spanning optics, signal processing, inverse problems, and image analysis
+  \item Co-founded \href{http://sci-microscopy.com/}{Spectral Coded Illumination, Inc.} to commercialize programmable LED illumination for microscopy; sold 70+ units to academic and industrial labs in 14 countries
 \end{itemize*}
 
 \smallskip
