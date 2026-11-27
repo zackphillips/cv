@@ -66,7 +66,8 @@
 \newcommand{\mhead}[1]{\leavevmode\marginpar{\raggedright\sffamily\footnotesize #1}}
 \newcommand{\rdate}[1]{{} \hfill #1}
 % Entry header row: name at 1.2x (\large = 14.4pt on the 12pt base); optional work mode and location at body size
-\newcommand{\entryhead}[3][]{{\large #2}\if\relax\detokenize{#1}\relax\else\ \textit{(#1)}\fi\rdate{ #3}}
+\definecolor{meta}{gray}{0.4}
+\newcommand{\entryhead}[3][]{{\large #2}\if\relax\detokenize{#1}\relax\else\ \textit{(#1)}\fi\rdate{\textcolor{meta}{#3}}}
 \renewcommand{\date}[1]{#1}
 \renewcommand{\labelitemi}{-}
 
@@ -116,7 +117,7 @@
 
 \par\vspace{-\baselineskip}
 
-\entryhead[hybrid]{\textbf{insitro}, Cell ML Platform}{South San Francisco, California}\newline
+\entryhead[hybrid]{\textbf{insitro}, Cell ML Platform}{South San Francisco, CA}\newline
 \emph{Director of Imaging, Cellular Machine Learning}  \rdate{{September~2025 -- Present}} \newline
 \emph{Senior Manager, Computational Microscopy}  \rdate{{September~2023 -- August~2025}} \newline
 \emph{Staff Automation Engineer, Microscopy}  \rdate{{March~2023 -- August~2023}} \newline
@@ -127,7 +128,7 @@
 \end{itemize*}
 
 \smallskip
-\entryhead[hybrid]{\textbf{Apple}, Exploratory Design Group (XDG)}{Cupertino, California}\newline
+\entryhead[hybrid]{\textbf{Apple}, Exploratory Design Group (XDG)}{Cupertino, CA}\newline
 \emph{Photonics Engineer}  \rdate{{July~2019 -- October~2021}}
 \begin{itemize*}
   \item Tech lead for an exploratory biophotonics prototype, covering optomechanical simulation and tolerance analysis (FRED, NX), FMEA, human-factors assessment, and a human-subjects study
@@ -136,7 +137,7 @@
 \end{itemize*}
 
 \smallskip
-\entryhead[on-site]{\textbf{Duke University}, DISP Lab}{Durham, North Carolina}\newline
+\entryhead[on-site]{\textbf{Duke University}, DISP Lab}{Durham, NC}\newline
 \emph{Associate in Research (\href{http://www.disp.duke.edu/}{PI: David Brady}) } \rdate{May~2013 -- May~2014}
 \begin{itemize*}
 	\item Optomechanical design engineer for the AWARE Gigapixel camera; Work featured on \href{http://www.npr.org/2013/12/10/250000359/supercamera-more-pixels-than-you-know-what-to-do-with}{NPR}
@@ -144,7 +145,7 @@
 
 \medskip
 \mhead{Education}%
-\entryhead{\textbf{University of California, Berkeley}}{Berkeley, California}\newline
+\entryhead{\textbf{University of California, Berkeley}}{Berkeley, CA}\newline
 \emph{Ph.D. and M.S., \href{http://ast.coe.berkeley.edu/}{Applied Science and Technology}}. \rdate{June~2014 -- May~2019}
 \begin{itemize*}
   \item Computational Microscopy Ph.D. spanning optics, signal processing, image analysis, and \\ inverse problems. Dissertation: \href{https://escholarship.org/uc/item/70d9j190}{Quantitative Microscopy Using Coded Illumination}
@@ -152,7 +153,7 @@
 \end{itemize*}
 
 \smallskip
-\entryhead{\textbf{University of North Carolina, Chapel Hill}}{Chapel Hill, North Carolina}\newline
+\entryhead{\textbf{University of North Carolina, Chapel Hill}}{Chapel Hill, NC}\newline
 \emph{B.S. with Highest Honors, \href{https://www.bme.unc.edu/}{Applied Science and Engineering}}. \rdate{August~2009 -- May~2013}
 
 
